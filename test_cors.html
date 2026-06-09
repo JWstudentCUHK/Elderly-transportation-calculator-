@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CORS Test</title>
+</head>
+<body>
+    <script>
+        fetch("https://nominatim.openstreetmap.org/search?q=%E6%97%BA%E8%A7%92%E4%B8%AD%E5%BF%83+Hong+Kong&format=json")
+            .then(r => r.json())
+            .then(data => console.log("Nominatim success:", data))
+            .catch(e => console.error("Nominatim error:", e));
+    </script>
+</body>
+</html>
