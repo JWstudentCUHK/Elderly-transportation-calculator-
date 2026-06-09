@@ -655,8 +655,7 @@ function initAutocomplete() {
                             let displayText = res.nameZH || res.nameEN || res.name;
                             if (address && address !== displayText) {
                                 // Nominatim's display_name can be long, so we truncate it for UI
-                                const shortAddress = address.split(',').slice(0, 3).join(',');
-                                displayText += ` <span style="font-size: 0.8em; color: #666;">(${shortAddress})</span>`;
+                                displayText += ` <span style="font-size: 0.8em; color: #666;">(${address})</span>`;
                             }
                             
                             return ` 
